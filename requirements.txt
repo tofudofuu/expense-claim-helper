@@ -1,0 +1,6 @@
+streamlit
+openpyxl
+pymupdf
+pillow
+pydantic
+google-genai
